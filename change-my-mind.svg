@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<title>Change My Mind blank meme template</title>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#dce8ef"/><stop offset="1" stop-color="#f5e9d7"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1000" cy="115" r="65" fill="#fff" opacity=".25"/>
+<path d="M0 520Q260 470 520 520T1200 500V675H0Z" fill="#c8b79f" opacity=".55"/>
+<path d="M410 675Q425 490 515 430Q600 385 685 430Q775 485 790 675Z" fill="#26394a"/>
+<path d="M510 430Q600 470 690 430L720 505Q600 565 480 505Z" fill="#314b60"/>
+<ellipse cx="600" cy="300" rx="108" ry="130" fill="#d9a47e"/>
+<path d="M493 286Q478 160 590 145Q704 145 710 276Q678 224 631 215Q570 249 493 236Z" fill="#49352e"/>
+<path d="M510 300Q545 280 570 300M630 300Q655 280 682 300" fill="none" stroke="#342a26" stroke-width="10" stroke-linecap="round"/>
+<path d="M574 365Q602 378 630 363" fill="none" stroke="#754b3d" stroke-width="7" stroke-linecap="round"/>
+<path d="M485 675L485 520M715 675L715 520" stroke="#172431" stroke-width="22"/>
+<path d="M90 500H1110L1160 675H40Z" fill="#76533d"/>
+<path d="M90 500H1110L1090 535H110Z" fill="#9a7253"/>
+<rect x="285" y="330" width="630" height="250" rx="8" fill="#fffdf8" stroke="#282828" stroke-width="12"/>
+<rect x="303" y="348" width="594" height="214" fill="none" stroke="#d9d3c8" stroke-width="3" stroke-dasharray="10 9"/>
+<text x="600" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#fff" opacity=".8">CHANGE MY MIND</text>
+</svg>
